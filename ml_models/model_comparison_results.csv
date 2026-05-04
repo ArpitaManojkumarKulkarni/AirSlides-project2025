@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score,Latency (ms)
+CNN,1.0,1.0,1.0,1.0,1753.63
+SVM,1.0,1.0,1.0,1.0,12485.63
+KNN,1.0,1.0,1.0,1.0,4032.21
